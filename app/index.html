@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — The Rivera Household Budget</title>
+<meta name="description" content="HomeLedger keeps one household's whole budget in one place: income, spending, categories, savings goals and a monthly report.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/"><span class="brand-mark">H</span> HomeLedger</a>
+    <nav class="main-nav" aria-label="Budget sections">
+      <a class="nav-link" href="#/">Dashboard</a>
+      <a class="nav-link" href="#/income">Income</a>
+      <a class="nav-link" href="#/expenses">Expenses</a>
+      <a class="nav-link" href="#/categories">Categories</a>
+      <a class="nav-link" href="#/goals">Savings goals</a>
+      <a class="nav-link" href="#/reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>HomeLedger</strong> — a household budget kept by the Rivera family. All figures are the household’s own November 2026 numbers, and everything you add or change is saved in this browser only.</p>
+    <p><button class="link-btn" id="reset-demo" type="button">Reset to the November demo data</button></p>
+  </div>
+</footer>
+</body>
+</html>
